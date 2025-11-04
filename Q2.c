@@ -9,10 +9,8 @@ int main()
     printf("Digite uma string: ");
     fgets(frase, TAM, stdin);
 
-    while (getchar() != '\n');
-
     printf("Digite um caractere: ");
-    scanf("%c", &caractere);
+    scanf(" %c", &caractere);
 
     for (int i = 0; i < TAM - 1; i++)
     {
